@@ -1,0 +1,1 @@
+This application will alert users about inclement weather events forecasted along a specific route when the user is projected to be on that route. It should also display relevant information about the current weather at the current location.
