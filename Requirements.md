@@ -26,6 +26,8 @@
       - Extreme weather events
       - High and low temperature
       - High wind speed
+- During navigation, I will be given the option to background the navigation
+  - Location services will only update my location every 15 minutes or when I am approaching a turn/exit
 - (V2: For possible mobile app) If I input this information from the mobile app, location services can be utilized to:
   - Automatically input my current location as the starting point
   - Track my current location as I travel to my destination
@@ -39,6 +41,5 @@
 
 ## Technical Requirements
 
-- The forecast and radar should be updated every minute (or as frequently as possible given API request restrictions)
-- (V2: for possible mobile app) Location data should be updated and rendered with a maximum five-second / 100 meter resolution
-- 
+- The forecast and radar should be updated whenever new information is available
+- (V2: for possible mobile app) Location data should be updated and rendered with a maximum one-second / 25 meter resolution
