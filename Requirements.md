@@ -1,13 +1,32 @@
 ## User Stories
 
-- As an unauthenticated user, I should be able to input a destination and starting point
+- When I start/connect to the application, I should be able to input a destination and starting point
 - The application will provide:
   - Step by step routing directions
   - A visual representation of the path taken to reach the destination from the given starting point
   - A list of all significant weather events I am am likely to encounter during the route
-  - The current weather conditions at the starting point and end point
+  - The current weather conditions at the current point and end point:
+      - Precipitation
+      - Extreme weather events
+      - Temperature
+      - Wind speed & direction
+      - Barometric pressure
+      - Cloud cover
+      - Fire and smoke
+      - Visibility
+  - The weather at the current location will be overlain on the map, showing temperature,
   - The projected weather at the destination when I arrive, as well as the five-day forecast for the destination
-- (Optional: For possible mobile app) If I input this information from the mobile app, location services can be utilized to:
+- I will receive alerts for all watches, warnings, advisories, and other weather emergencies anywhere along my route
+- When I arrive at my destination, the app will give me the option to exit navigation
+  - When the navigation exits, I will be given a summary of my trip, including:
+    - Total trip time
+    - Total driving time
+    - Weather encountered:
+      - Precipitation
+      - Extreme weather events
+      - High and low temperature
+      - High wind speed
+- (V2: For possible mobile app) If I input this information from the mobile app, location services can be utilized to:
   - Automatically input my current location as the starting point
   - Track my current location as I travel to my destination
   - Provide real time directions
@@ -16,5 +35,10 @@
 - As an authenticated user, I will have access to 
   - Previous locations I have inputted into the application
   - Saved settings (eg: units, UI modes, etc...)
-  - (Optional) Summary of previous trips I have been on (eg: adverse weather events encountered, total trip time, total driving time)
+  - (V2) Summary of previous trips I have been on
 
+## Technical Requirements
+
+- The forecast and radar should be updated every minute (or as frequently as possible given API request restrictions)
+- (V2: for possible mobile app) Location data should be updated and rendered with a maximum five-second / 100 meter resolution
+- 
