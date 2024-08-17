@@ -21,6 +21,7 @@
   - When the navigation exits, I will be given a summary of my trip, including:
     - Total trip time
     - Total driving time
+    - Trip date and time
     - Weather encountered:
       - Precipitation
       - Extreme weather events
