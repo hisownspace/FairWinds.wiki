@@ -1,6 +1,23 @@
 ## Locations classes
+- [ ] TripLocation should accept a longitude and latitude
+  - [ ] Incorrect values should be appropriately handled (ex: too many trailing digits, outside of range, non-numeric values)
+    - This should really be handled before we get to this part of the system
+  - [ ] Locations without information in the database should be appropriately handled
+    - The app should continue working, but data for that location should be represented appropriately
 - [ ] TripLocation should:
   - [ ] On Initialization:
     - [ ] Request metadata from weather API:
       - [ ] URL for hourly forecast
-      - [ ] 
+      - [ ] URL for observation stations in the area
+      - [ ] Timezone and closet City, and State
+      - [ ] ZoneId associated with location
+    - [ ] Request for hourly forecast data for zone
+      - [ ] Parse the data for predicted conditions when arrival is expected and data deemed relevant
+        - [ ] Relevant Data:
+          - [ ]
+      - [ ] Schedule another request based on distance from location and expiry header on response
+    - [ ] Request for watches, warnings, and other alerts for zone
+      - [ ] Parse the data for data deemed relevant
+        - [ ] Relevant Data:
+          - [ ]
+      - [ ] Schedule another request based on distance from location and expiry header on response
